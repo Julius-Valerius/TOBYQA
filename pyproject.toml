@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
-    { name = "Haoyu Yao", email = "yaohaoyu@stu.xjtu.edu.cn" },
+    { name = "Haoyu Yao", email = "julius06@foxmail.com" },
     { name = "Pengcheng Xie", email = "pxie@lbl.gov" }
 ]
 keywords = [
@@ -37,6 +37,10 @@ dependencies = [
     "scipy>=1.8.0",
     "matplotlib>=3.5.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/Julius-Valerius/TOBYQA"
+Repository = "https://github.com/Julius-Valerius/TOBYQA"
 
 [project.optional-dependencies]
 benchmarks = [
